@@ -1,7 +1,399 @@
 { "commands": [
+{ "hdr": "740", "rax": "760", "fcm1": true, "dbg": true, "cmd": {"22": "0100"}, "freq": 1,
+  "signals": [
+    {"id": "KADJAR_STEER_ANGLE", "path": "Movement", "fmt": { "len": 16, "max": 32767, "min": -32768, "add": -32768, "unit": "degrees" }, "name": "Steering wheel angle"}
+  ]},
+{ "hdr": "740", "rax": "760", "fcm1": true, "dbg": true, "cmd": {"22": "012F"}, "freq": 1,
+  "signals": [
+    {"id": "KADJAR_ECU_V", "path": "Battery", "fmt": { "len": 8, "max": 25.5, "div": 10, "unit": "volts" }, "name": "Computer supply voltage"}
+  ]},
+{ "hdr": "740", "rax": "760", "fcm1": true, "dbg": true, "cmd": {"22": "4B00"}, "freq": 1,
+  "signals": [
+    {"id": "KADJAR_FL_VSS", "path": "Movement", "fmt": { "len": 16, "max": 65535, "unit": "kilometersPerHour" }, "name": "FL wheel speed"}
+  ]},
+{ "hdr": "740", "rax": "760", "fcm1": true, "dbg": true, "cmd": {"22": "4B01"}, "freq": 1,
+  "signals": [
+    {"id": "KADJAR_FR_VSS", "path": "Movement", "fmt": { "len": 16, "max": 65535, "unit": "kilometersPerHour" }, "name": "FR wheel speed"}
+  ]},
+{ "hdr": "740", "rax": "760", "fcm1": true, "dbg": true, "cmd": {"22": "4B02"}, "freq": 1,
+  "signals": [
+    {"id": "KADJAR_RL_VSS", "path": "Movement", "fmt": { "len": 16, "max": 65535, "unit": "kilometersPerHour" }, "name": "RL wheel speed"}
+  ]},
+{ "hdr": "740", "rax": "760", "fcm1": true, "dbg": true, "cmd": {"22": "4B03"}, "freq": 1,
+  "signals": [
+    {"id": "KADJAR_RR_VSS", "path": "Movement", "fmt": { "len": 16, "max": 65535, "unit": "kilometersPerHour" }, "name": "RR wheel speed"}
+  ]},
+{ "hdr": "740", "rax": "760", "fcm1": true, "dbg": true, "cmd": {"22": "4B04"}, "freq": 0.25,
+  "signals": [
+    {"id": "KADJAR_VSS_740", "path": "Movement", "fmt": { "len": 16, "max": 655.35, "div": 100, "unit": "kilometersPerHour" }, "name": "Vehicle speed"}
+  ]},
+{ "hdr": "740", "rax": "760", "fcm1": true, "dbg": true, "cmd": {"22": "4B06"}, "freq": 1,
+  "signals": [
+    {"id": "KADJAR_ODO_740", "path": "Trips", "fmt": { "len": 32, "max": 42949672.950000003, "div": 100, "unit": "kilometers" }, "name": "Odometer"}
+  ]},
+{ "hdr": "740", "rax": "760", "fcm1": true, "dbg": true, "cmd": {"22": "4B07"}, "freq": 1,
+  "signals": [
+    {"id": "KADJAR_ACCEL_LONG", "path": "Movement", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Acceleration, longitudinal"}
+  ]},
+{ "hdr": "740", "rax": "760", "fcm1": true, "dbg": true, "cmd": {"22": "4B0B"}, "freq": 1,
+  "signals": [
+    {"id": "KADJAR_ACCEL_LAT", "path": "Movement", "fmt": { "len": 8, "max": 255, "unit": "gravity" }, "name": "Acceleration, lateral"}
+  ]},
+{ "hdr": "740", "rax": "760", "fcm1": true, "dbg": true, "cmd": {"22": "4B0C"}, "freq": 1,
+  "signals": [
+    {"id": "KADJAR_YAW", "path": "Movement", "fmt": { "len": 16, "max": 32767, "min": -32768, "add": -32768, "unit": "unknown" }, "name": "Yaw angle"}
+  ]},
+{ "hdr": "740", "rax": "760", "fcm1": true, "dbg": true, "cmd": {"22": "4B0E"}, "freq": 1,
+  "signals": [
+    {"id": "KADJAR_BRAKE_P_MC", "path": "Control", "fmt": { "len": 8, "max": 255, "unit": "bars" }, "name": "Brake pressure, master cylinder"}
+  ]},
+{ "hdr": "740", "rax": "760", "fcm1": true, "dbg": true, "cmd": {"22": "4B11"}, "freq": 1,
+  "signals": [
+    {"id": "KADJAR_BRAKE_PEDAL", "path": "Control", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Brake pedal"}
+  ]},
+{ "hdr": "740", "rax": "760", "fcm1": true, "dbg": true, "cmd": {"22": "4B1A"}, "freq": 1,
+  "signals": [
+    {"id": "KADJAR_VEH", "path": "Engine", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Vehicle status"}
+  ]},
+{ "hdr": "740", "rax": "760", "fcm1": true, "dbg": true, "cmd": {"22": "4B24"}, "freq": 1,
+  "signals": [
+    {"id": "KADJAR_SPEEDO_IDX", "path": "Movement", "fmt": { "len": 16, "max": 65535, "unit": "millimeters" }, "name": "Speedometer index"}
+  ]},
+{ "hdr": "740", "rax": "760", "fcm1": true, "dbg": true, "cmd": {"22": "4B31"}, "freq": 1,
+  "signals": [
+    {"id": "KADJAR_HILL_START", "path": "Engine", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Hill start assist"}
+  ]},
+{ "hdr": "740", "rax": "760", "fcm1": true, "dbg": true, "cmd": {"22": "4B35"}, "freq": 1,
+  "signals": [
+    {"id": "KADJAR_EBD",              "path": "Engine",  "fmt": {           "len": 1, "max": 1, "unit": "scalar" }, "name": "Electronic brake force distribution"},
+    {"id": "KADJAR_EBD_WARN",         "path": "Engine",  "fmt": {"bix": 1,  "len": 1, "max": 1, "unit": "scalar" }, "name": "Electronic brake force distribution, warning"},
+    {"id": "KADJAR_ABS",              "path": "Engine",  "fmt": {"bix": 2,  "len": 1, "max": 1, "unit": "scalar" }, "name": "Anti-lock brakes"},
+    {"id": "KADJAR_ABS_WARN",         "path": "Engine",  "fmt": {"bix": 3,  "len": 1, "max": 1, "unit": "scalar" }, "name": "ABS, warning"},
+    {"id": "KADJAR_TC_OFF",           "path": "Engine",  "fmt": {"bix": 4,  "len": 1, "max": 1, "unit": "scalar" }, "name": "Traction control, deactivated"},
+    {"id": "KADJAR_TC",               "path": "Engine",  "fmt": {"bix": 6,  "len": 1, "max": 1, "unit": "scalar" }, "name": "Traction control"},
+    {"id": "KADJAR_TC_WARN",          "path": "Engine",  "fmt": {"bix": 7,  "len": 1, "max": 1, "unit": "scalar" }, "name": "Traction control, warning"},
+    {"id": "KADJAR_ESP_OFF",          "path": "Engine",  "fmt": {"bix": 8,  "len": 1, "max": 1, "unit": "scalar" }, "name": "ESP, deactivated"},
+    {"id": "KADJAR_TRAJ_CTRL",        "path": "Engine",  "fmt": {"bix": 10, "len": 1, "max": 1, "unit": "scalar" }, "name": "Trajectory control"},
+    {"id": "KADJAR_TRAJ_CTRL_WARN",   "path": "Engine",  "fmt": {"bix": 11, "len": 1, "max": 1, "unit": "scalar" }, "name": "Trajectory control, warning"},
+    {"id": "KADJAR_TORQUE_CTRL",      "path": "Engine",  "fmt": {"bix": 12, "len": 1, "max": 1, "unit": "scalar" }, "name": "Engine torque control"},
+    {"id": "KADJAR_TORQUE_CTRL_WARN", "path": "Engine",  "fmt": {"bix": 13, "len": 1, "max": 1, "unit": "scalar" }, "name": "Engine torque control, warning"},
+    {"id": "KADJAR_EBA_ASSIST",       "path": "Engine",  "fmt": {"bix": 15, "len": 1, "max": 1, "unit": "scalar" }, "name": "Emergency braking assistance"},
+    {"id": "KADJAR_EBA_ASSIST_WARN",  "path": "Engine",  "fmt": {"bix": 16, "len": 1, "max": 1, "unit": "scalar" }, "name": "Emergency braking assistance, warning"},
+    {"id": "KADJAR_EBA_ANT",          "path": "Engine",  "fmt": {"bix": 20, "len": 1, "max": 1, "unit": "scalar" }, "name": "Emergency braking anticipation"},
+    {"id": "KADJAR_EBA_ANT_WARN",     "path": "Engine",  "fmt": {"bix": 21, "len": 1, "max": 1, "unit": "scalar" }, "name": "Emergency braking anticipation, warning"},
+    {"id": "KADJAR_ANTI_ROLL",        "path": "Engine",  "fmt": {"bix": 24, "len": 1, "max": 1, "unit": "scalar" }, "name": "Anti-rollover control"},
+    {"id": "KADJAR_ANTI_ROLL_WARN",   "path": "Engine",  "fmt": {"bix": 25, "len": 1, "max": 1, "unit": "scalar" }, "name": "Anti-rollover control, warning"},
+    {"id": "KADJAR_BRAKE_DIVE",       "path": "Control", "fmt": {"bix": 32, "len": 1, "max": 1, "unit": "scalar" }, "name": "Brake dive limiter"},
+    {"id": "KADJAR_BRAKE_DIVE_WARN",  "path": "Control", "fmt": {"bix": 33, "len": 1, "max": 1, "unit": "scalar" }, "name": "Brake dive limiter, warning"}
+  ]},
+{ "hdr": "740", "rax": "760", "fcm1": true, "dbg": true, "cmd": {"22": "4B36"}, "freq": 1,
+  "signals": [
+    {"id": "KADJAR_STEER_ANGLE_OFFSET", "path": "Movement", "fmt": { "len": 8, "max": 255, "unit": "degrees" }, "name": "Steering wheel angle, offset"}
+  ]},
+{ "hdr": "740", "rax": "760", "fcm1": true, "dbg": true, "cmd": {"22": "4B37"}, "freq": 1,
+  "signals": [
+    {"id": "KADJAR_ACCEL_LAT_OFFSET", "path": "Movement", "fmt": { "len": 8, "max": 255, "unit": "gravity" }, "name": "Acceleration offset, lateral"}
+  ]},
+{ "hdr": "740", "rax": "760", "fcm1": true, "dbg": true, "cmd": {"22": "4B38"}, "freq": 1,
+  "signals": [
+    {"id": "KADJAR_ACCEL_LONG_OFFSET", "path": "Movement", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Acceleration offset, longitudinal"}
+  ]},
+{ "hdr": "740", "rax": "760", "fcm1": true, "dbg": true, "cmd": {"22": "4B39"}, "freq": 1,
+  "signals": [
+    {"id": "KADJAR_P_SNS_OFFSET", "path": "Engine", "fmt": { "len": 8, "max": 255, "unit": "bars" }, "name": "Pressure sensor offset"}
+  ]},
+{ "hdr": "740", "rax": "760", "fcm1": true, "dbg": true, "cmd": {"22": "4B3C"}, "freq": 1,
+  "signals": [
+    {"id": "KADJAR_DRIVE_TYPE", "path": "Drivetrain", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Driving type"}
+  ]},
+{ "hdr": "740", "rax": "760", "fcm1": true, "dbg": true, "cmd": {"22": "4B42"}, "freq": 1,
+  "signals": [
+    {"id": "KADJAR_STEER_SPD", "path": "Movement", "fmt": { "len": 16, "max": 32767, "min": -32768, "add": -32768, "unit": "unknown" }, "name": "Steering wheel speed"}
+  ]},
 { "hdr": "743", "cmd": {"22": "0207"}, "freq": 2,
   "signals": [
     {"id": "KADJAR_ODO", "path": "Trips", "fmt": { "len": 24, "max": 16777215, "unit": "kilometers" }, "name": "Odometer", "suggestedMetric": "odometer"}
+  ]},
+{ "hdr": "743", "rax": "763", "dbg": true, "cmd": {"22": "0104"}, "freq": 30,
+  "signals": [
+    {"id": "KADJAR_DIST_UNITS", "path": "Trips", "fmt": {"bix": 7, "len": 1, "max": 1, "unit": "offon" }, "name": "Distance units"}
+  ]},
+{ "hdr": "743", "rax": "763", "dbg": true, "cmd": {"22": "0105"}, "freq": 1,
+  "signals": [
+    {"id": "KADJAR_CONS_MEASUREMENT", "path": "Engine", "fmt": {"bix": 6, "len": 2, "max": 3, "unit": "scalar" }, "name": "Consumption measurement units"}
+  ]},
+{ "hdr": "743", "rax": "763", "dbg": true, "cmd": {"22": "0106"}, "freq": 1,
+  "signals": [
+    {"id": "KADJAR_ADAC_DISPLAY_TYPE", "path": "Engine", "fmt": {"bix": 6, "len": 2, "max": 3, "unit": "scalar" }, "name": "Trip computer display type"}
+  ]},
+{ "hdr": "743", "rax": "763", "dbg": true, "cmd": {"22": "0201"}, "freq": 1,
+  "signals": [
+    {"id": "KADJAR_OIL_CHANGE_INTERVAL_KM", "path": "Engine", "fmt": { "len": 16, "max": 40720, "mul": 64, "div": 103, "unit": "miles" }, "name": "Oil change interval in km"}
+  ]},
+{ "hdr": "743", "rax": "763", "dbg": true, "cmd": {"22": "0202"}, "freq": 1,
+  "signals": [
+    {"id": "KADJAR_OIL_CHANGE_FREQUENCY", "path": "Engine", "fmt": { "len": 16, "max": 65535, "unit": "unknown" }, "name": "Oil change frequency in days"}
+  ]},
+{ "hdr": "743", "rax": "763", "dbg": true, "cmd": {"22": "0203"}, "freq": 1,
+  "signals": [
+    {"id": "KADJAR_OIL_CHANGE_RANGE_CURRENT_KM", "path": "Trips", "fmt": { "len": 16, "max": 40720, "mul": 64, "div": 103, "unit": "miles" }, "name": "Oil change range/current value in km"}
+  ]},
+{ "hdr": "743", "rax": "763", "dbg": true, "cmd": {"22": "0204"}, "freq": 1,
+  "signals": [
+    {"id": "KADJAR_OIL_SERVICE_INTERVAL", "path": "Engine", "fmt": { "len": 16, "max": 65535, "unit": "unknown" }, "name": "Oil service interval in days"}
+  ]},
+{ "hdr": "743", "rax": "763", "dbg": true, "cmd": {"22": "020C"}, "freq": 3600,
+  "signals": [
+    {"id": "KADJAR_MAINTENANCE_AUTONOMY_INTERVAL_DAYS", "path": "Engine", "fmt": { "len": 16, "max": 65535, "unit": "unknown" }, "name": "Maintenance autonomy interval in days"}
+  ]},
+{ "hdr": "743", "rax": "763", "dbg": true, "cmd": {"22": "020D"}, "freq": 3600,
+  "signals": [
+    {"id": "KADJAR_MAINTENANCE_AUTONOMY_CURRENT_KM", "path": "Engine", "fmt": { "len": 16, "max": 40720, "mul": 64, "div": 103, "unit": "miles" }, "name": "Maintenance autonomy/current value in km"}
+  ]},
+{ "hdr": "743", "rax": "763", "dbg": true, "cmd": {"22": "020E"}, "freq": 3600,
+  "signals": [
+    {"id": "KADJAR_MAINTENANCE_AUTONOMY_CURRENT_DAYS", "path": "Engine", "fmt": { "len": 16, "max": 65535, "unit": "unknown" }, "name": "Maintenance autonomy/current value days"}
+  ]},
+{ "hdr": "743", "rax": "763", "din": "C0", "dbg": true, "cmd": {"22": "2006"}, "freq": 5,
+  "signals": [
+    {"id": "KADJAR_BAT_V", "path": "Battery", "fmt": { "len": 16, "max": 6553, "div": 10, "unit": "volts" }, "name": "Battery voltage"}
+  ]},
+{ "hdr": "743", "rax": "763", "dbg": true, "cmd": {"22": "2201"}, "freq": 30,
+  "signals": [
+    {"id": "KADJAR_CURRENT_FLI", "path": "Fuel", "fmt": { "len": 16, "max": 655, "div": 100, "unit": "liters" }, "name": "Current fuel level"}
+  ]},
+{ "hdr": "743", "rax": "763", "dbg": true, "cmd": {"22": "2203"}, "freq": 30,
+  "signals": [
+    {"id": "KADJAR_FLI_DISPLAYED", "path": "Fuel", "fmt": { "len": 16, "max": 655, "div": 100, "unit": "liters" }, "name": "Fuel level displayed"}
+  ]},
+{ "hdr": "744", "rax": "764", "dbg": true, "cmd": {"22": "4009"}, "freq": 10,
+  "signals": [
+    {"id": "KADJAR_CABIN_T", "path": "Climate", "fmt": { "len": 16, "max": 3236.7, "min": -3316.8, "div": 10, "add": -40, "sign": true, "unit": "celsius" }, "name": "Cabin temperature"}
+  ]},
+{ "hdr": "744", "rax": "764", "dbg": true, "cmd": {"22": "400A"}, "freq": 5,
+  "signals": [
+    {"id": "KADJAR_EVAP_T", "path": "Climate", "fmt": { "len": 16, "max": 6513.5, "min": -40, "div": 10, "add": -40, "unit": "celsius" }, "name": "Evaporator temperature"}
+  ]},
+{ "hdr": "744", "rax": "764", "dbg": true, "cmd": {"22": "4341"}, "freq": 5,
+  "signals": [
+    {"id": "KADJAR_PTC_REQ", "path": "Climate", "fmt": {"bix": 4, "len": 4, "max": 15, "unit": "scalar" }, "name": "Electric heater request"}
+  ]},
+{ "hdr": "744", "rax": "764", "dbg": true, "cmd": {"22": "4368"}, "freq": 5,
+  "signals": [
+    {"id": "KADJAR_EVAP_T_SET", "path": "Climate", "fmt": { "len": 16, "max": 6513.5, "min": -40, "div": 10, "add": -40, "unit": "celsius" }, "name": "Evaporator temperature set point"}
+  ]},
+{ "hdr": "744", "rax": "764", "dbg": true, "cmd": {"22": "4369"}, "freq": 5,
+  "signals": [
+    {"id": "KADJAR_COMP_P", "path": "Climate", "fmt": { "len": 16, "max": 6553.5, "div": 10, "unit": "bars" }, "name": "A/C compressor pressure"}
+  ]},
+{ "hdr": "744", "rax": "764", "dbg": true, "cmd": {"22": "43A5"}, "freq": 5,
+  "signals": [
+    {"id": "KADJAR_COND_T_SET", "path": "Climate", "fmt": { "len": 16, "max": 87.998, "min": -40, "div": 512, "add": -40, "unit": "celsius" }, "name": "Heating condenser temperature set point"}
+  ]},
+{ "hdr": "744", "rax": "764", "dbg": true, "cmd": {"22": "43D8"}, "freq": 5,
+  "signals": [
+    {"id": "KADJAR_COMP_RPM", "path": "Climate", "fmt": { "len": 16, "max": 65535, "unit": "rpm" }, "name": "A/C compressor speed"}
+  ]},
+{ "hdr": "744", "rax": "764", "dbg": true, "cmd": {"22": "4402"}, "freq": 5,
+  "signals": [
+    {"id": "KADJAR_COMP_MODE", "path": "Climate", "name": "A/C compressor mode", "fmt": {"bix": 4, "len": 4, "map": {
+          "1": { "description": "A/C",       "value": "AC" },
+          "2": { "description": "De-ice",    "value": "DEICE" },
+          "4": { "description": "Heat pump", "value": "HEAT_PUMP" },
+          "6": { "description": "Demisting", "value": "DEMIST" },
+          "7": { "description": "Idle",      "value": "IDLE" }
+        }}
+    }
+  ]},
+{ "hdr": "744", "rax": "764", "dbg": true, "cmd": {"22": "4404"}, "freq": 5,
+  "signals": [
+    {"id": "KADJAR_COMP_RPM_REQ", "path": "Climate", "fmt": { "len": 16, "max": 65535, "unit": "rpm" }, "name": "A/C compressor speed request"}
+  ]},
+{ "hdr": "744", "rax": "764", "dbg": true, "cmd": {"22": "440C"}, "freq": 5,
+  "signals": [
+    {"id": "KADJAR_COMP_DIS_T", "path": "Climate", "fmt": { "len": 16, "max": 32737.5, "min": -30, "div": 2, "add": -30, "unit": "celsius" }, "name": "A/C compressor discharge temperature"}
+  ]},
+{ "hdr": "744", "rax": "764", "dbg": true, "cmd": {"22": "440D"}, "freq": 5,
+  "signals": [
+    {"id": "KADJAR_COMP_SUC_T", "path": "Climate", "fmt": { "len": 16, "max": 32737.5, "min": -30, "div": 2, "add": -30, "unit": "celsius" }, "name": "A/C compressor suction temperature"}
+  ]},
+{ "hdr": "744", "rax": "764", "dbg": true, "cmd": {"22": "4429"}, "freq": 5,
+  "signals": [
+    {"id": "KADJAR_COND_T", "path": "Climate", "fmt": { "len": 16, "max": 215.996, "min": -40, "div": 256, "add": -40, "unit": "celsius" }, "name": "Heating condenser temperature"}
+  ]},
+{ "hdr": "744", "rax": "764", "dbg": true, "cmd": {"22": "4436"}, "freq": 5,
+  "signals": [
+    {"id": "KADJAR_COMP_PWR", "path": "Climate", "fmt": { "len": 16, "max": 16383.75, "div": 4, "unit": "watts" }, "name": "A/C compressor power"}
+  ]},
+{ "hdr": "745", "rax": "765", "fcm1": true, "dbg": true, "cmd": {"22": "6300"}, "freq": 60,
+  "signals": [
+    {"id": "KADJAR_TP_FL", "path": "Tires", "fmt": {           "len": 16, "max": 767.25, "mul": 3, "div": 4, "nullmax": 767.25, "unit": "kilopascal" }, "name": "Front left tire pressure"},
+    {"id": "KADJAR_TP_FR", "path": "Tires", "fmt": {"bix": 16, "len": 16, "max": 767.25, "mul": 3, "div": 4, "nullmax": 767.25, "unit": "kilopascal" }, "name": "Front right tire pressure"},
+    {"id": "KADJAR_TP_RL", "path": "Tires", "fmt": {"bix": 32, "len": 16, "max": 767.25, "mul": 3, "div": 4, "nullmax": 767.25, "unit": "kilopascal" }, "name": "Rear left tire pressure"},
+    {"id": "KADJAR_TP_RR", "path": "Tires", "fmt": {"bix": 48, "len": 16, "max": 767.25, "mul": 3, "div": 4, "nullmax": 767.25, "unit": "kilopascal" }, "name": "Rear right tire pressure"}
+  ]},
+{ "hdr": "745", "rax": "765", "dbg": true, "cmd": {"22": "6301"}, "freq": 60,
+  "signals": [
+    {"id": "KADJAR_TP_FR_STATUS", "path": "Tires", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Front right tire pressure record, raw"}
+  ]},
+{ "hdr": "745", "rax": "765", "dbg": true, "cmd": {"22": "6302"}, "freq": 60,
+  "signals": [
+    {"id": "KADJAR_TP_RL_STATUS", "path": "Tires", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Rear left tire pressure record, raw"}
+  ]},
+{ "hdr": "745", "rax": "765", "dbg": true, "cmd": {"22": "6303"}, "freq": 60,
+  "signals": [
+    {"id": "KADJAR_TP_RR_STATUS", "path": "Tires", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Rear right tire pressure record, raw"}
+  ]},
+{ "hdr": "745", "rax": "765", "fcm1": true, "dbg": true, "cmd": {"22": "6310"}, "freq": 60,
+  "signals": [
+    {"id": "KADJAR_TT_FL", "path": "Tires", "fmt": {           "len": 8, "max": 97, "min": -30, "add": -30, "nullmax": 97, "unit": "celsius" }, "name": "Front left tire temperature"},
+    {"id": "KADJAR_TT_FR", "path": "Tires", "fmt": {"bix": 8,  "len": 8, "max": 97, "min": -30, "add": -30, "nullmax": 97, "unit": "celsius" }, "name": "Front right tire temperature"},
+    {"id": "KADJAR_TT_RL", "path": "Tires", "fmt": {"bix": 16, "len": 8, "max": 97, "min": -30, "add": -30, "nullmax": 97, "unit": "celsius" }, "name": "Rear left tire temperature"},
+    {"id": "KADJAR_TT_RR", "path": "Tires", "fmt": {"bix": 24, "len": 8, "max": 97, "min": -30, "add": -30, "nullmax": 97, "unit": "celsius" }, "name": "Rear right tire temperature"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "2001"}, "freq": 5,
+  "signals": [
+    {"id": "KADJAR_WATER_T", "path": "Engine", "fmt": { "len": 16, "max": 6280, "min": -273, "div": 10, "add": -273, "unit": "celsius" }, "name": "Water temperature"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "2003"}, "freq": 0.25,
+  "signals": [
+    {"id": "KADJAR_VSS_7E0", "path": "Movement", "fmt": { "len": 16, "max": 655, "div": 100, "unit": "kilometersPerHour" }, "name": "Vehicle speed"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "2005"}, "freq": 5,
+  "signals": [
+    {"id": "KADJAR_BAT_V_12_V", "path": "Battery", "fmt": { "len": 16, "max": 655, "div": 100, "unit": "volts" }, "name": "BATTERY VOLTAGE 12 v"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "2007"}, "freq": 1,
+  "signals": [
+    {"id": "KADJAR_EST_OIL_T", "path": "Engine", "fmt": { "len": 16, "max": 6280.5, "min": -273, "div": 10, "add": -273, "unit": "celsius" }, "name": "Engine oil temperature, estimated"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "200B"}, "freq": 1,
+  "signals": [
+    {"id": "KADJAR_PEDAL_POTENTIOMETER_1_V", "path": "Battery", "fmt": { "len": 16, "max": 65535, "unit": "millivolts" }, "name": "Pedal potentiometer track 1 voltage"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "200C"}, "freq": 1,
+  "signals": [
+    {"id": "KADJAR_PEDAL_POTENTIOMETER_2_V", "path": "Battery", "fmt": { "len": 16, "max": 65535, "unit": "millivolts" }, "name": "Pedal potentiometer track 2 voltage"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "200D"}, "freq": 1,
+  "signals": [
+    {"id": "KADJAR_REFRIGERANT_FLUID_V", "path": "Battery", "fmt": { "len": 16, "max": 655, "div": 100, "unit": "volts" }, "name": "Refrigerant fluid sensor voltage"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "200E"}, "freq": 1,
+  "signals": [
+    {"id": "KADJAR_COMPUTER_AFTER_IGN", "path": "Engine", "fmt": {"bix": 7, "len": 1, "max": 1, "unit": "scalar" }, "name": "Computer + after ignition"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "200F"}, "freq": 1,
+  "signals": [
+    {"id": "KADJAR_BRAKING_DETECTED", "path": "Engine", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Braking detected multiplex signal"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "2014"}, "freq": 1,
+  "signals": [
+    {"id": "KADJAR_CAM_TDC", "path": "Engine", "fmt": {"bix": 7, "len": 1, "max": 1, "unit": "scalar" }, "name": "Camshaft / TDC synchronisation"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "2016"}, "freq": 1,
+  "signals": [
+    {"id": "KADJAR_CRANK_SYNC", "path": "Engine", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Crankshaft synchronization"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "201E"}, "freq": 1,
+  "signals": [
+    {"id": "KADJAR_AC_COMP", "path": "Climate", "fmt": {"bix": 7, "len": 1, "max": 1, "unit": "offon" }, "name": "A/C compressor"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "2021"}, "freq": 1,
+  "signals": [
+    {"id": "KADJAR_SENSORS_NO_1_FEED_V", "path": "Battery", "fmt": { "len": 16, "max": 65535, "unit": "millivolts" }, "name": "Sensors no. 1 feed voltage"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "2022"}, "freq": 1,
+  "signals": [
+    {"id": "KADJAR_SENSORS_NO_2_FEED_V", "path": "Battery", "fmt": { "len": 16, "max": 65535, "unit": "millivolts" }, "name": "Sensors no. 2 feed voltage"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "2026"}, "freq": 0.25,
+  "signals": [
+    {"id": "KADJAR_WIRED_BRAKE_CONTACT", "path": "Control", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Wired brake contact"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "202E"}, "freq": 0.25,
+  "signals": [
+    {"id": "KADJAR_ACCEL_PEDAL_POS", "path": "Movement", "fmt": { "len": 16, "max": 81.91, "div": 800, "unit": "scalar" }, "name": "Accelerator pedal position"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "2036"}, "freq": 0.25,
+  "signals": [
+    {"id": "KADJAR_BRAKE_ACCEL_PEDAL", "path": "Control", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Brake/accelerator pedal inconsistency"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "2047"}, "freq": 1,
+  "signals": [
+    {"id": "KADJAR_FIRST_START", "path": "Engine", "fmt": {"bix": 7, "len": 1, "max": 1, "unit": "scalar" }, "name": "First start"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "204A"}, "freq": 1,
+  "signals": [
+    {"id": "KADJAR_FAN_HI_SPD", "path": "Engine", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Fan high speed request"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "2057"}, "freq": 1,
+  "signals": [
+    {"id": "KADJAR_ALTERNATOR_POWER", "path": "Engine", "fmt": { "len": 16, "max": 655350, "mul": 10, "unit": "watts" }, "name": "Alternator power"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "206D"}, "freq": 1,
+  "signals": [
+    {"id": "KADJAR_CLUTCH_CONTACT_WIRE", "path": "Engine", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Clutch contact wire connection"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "2099"}, "freq": 1,
+  "signals": [
+    {"id": "KADJAR_ALTERNATOR_LOAD", "path": "Engine", "fmt": { "len": 8, "max": 100, "mul": 20, "div": 51, "unit": "percent" }, "name": "Alternator load"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "209A"}, "freq": 1,
+  "signals": [
+    {"id": "KADJAR_IDLE_ADAPT_CORR", "path": "Engine", "fmt": { "len": 16, "max": 1023.9687, "min": -1024, "div": 32, "sign": true, "unit": "newtonMeters" }, "name": "Idle adaptive correction"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "210E"}, "freq": 1,
+  "signals": [
+    {"id": "KADJAR_NUM_ROT_ENG", "path": "Engine", "fmt": { "len": 32, "max": 4294967295, "add": 2147483648, "sign": true, "unit": "unknown" }, "name": "Number of rotation of engine"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "2161"}, "freq": 1,
+  "signals": [
+    {"id": "KADJAR_CRANK_SIG", "path": "Engine", "fmt": {"bix": 7, "len": 1, "max": 1, "unit": "scalar" }, "name": "Crank signal"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "2162"}, "freq": 3600,
+  "signals": [
+    {"id": "KADJAR_CRANK", "path": "Engine", "fmt": { "len": 16, "max": 65535, "unit": "scalar" }, "name": "Crankshaft synchronisation loss counter"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "222A"}, "freq": 1,
+  "signals": [
+    {"id": "KADJAR_REFRIGERANT_P", "path": "Engine", "fmt": { "len": 16, "max": 6553, "div": 10, "unit": "bars" }, "name": "Refrigerant pressure"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "222D"}, "freq": 1,
+  "signals": [
+    {"id": "KADJAR_CLU_CONTACT_WIRE_SIG", "path": "Transmission", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Clutch contact wire signal"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "2246"}, "freq": 1,
+  "signals": [
+    {"id": "KADJAR_IDLE_REG_INT_CORR", "path": "Engine", "fmt": { "len": 16, "max": 1023.9687, "min": -1024, "div": 32, "sign": true, "unit": "newtonMeters" }, "name": "Idle regulation integral correction"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "2401"}, "freq": 1,
+  "signals": [
+    {"id": "KADJAR_BOOST_P", "path": "Engine", "fmt": { "len": 16, "max": 65535, "unit": "unknown" }, "name": "Boost pressure"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "240B"}, "freq": 1,
+  "signals": [
+    {"id": "KADJAR_MANIFOLD_P", "path": "Engine", "fmt": { "len": 16, "max": 65535, "unit": "unknown" }, "name": "Manifold pressure"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "243F"}, "freq": 5,
+  "signals": [
+    {"id": "KADJAR_MANIFOLD_AIR_T", "path": "Engine", "fmt": { "len": 16, "max": 6280, "min": -273, "div": 10, "add": -273, "unit": "celsius" }, "name": "Manifold air temperature"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "24D7"}, "freq": 1,
+  "signals": [
+    {"id": "KADJAR_MANIFOLD_P_LIN", "path": "Engine", "fmt": { "len": 16, "max": 65535, "unit": "unknown" }, "name": "Manifold pressure, linearized"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "281B"}, "freq": 30,
+  "signals": [
+    {"id": "KADJAR_LOW_FLI_INFORMATION", "path": "Fuel", "fmt": {"bix": 7, "len": 1, "max": 1, "unit": "scalar" }, "name": "Low fuel level information"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "2C03"}, "freq": 1,
+  "signals": [
+    {"id": "KADJAR_GEARBOX_RATIO_TGT", "path": "Transmission", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Gearbox ratio, target"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "2C04"}, "freq": 1,
+  "signals": [
+    {"id": "KADJAR_GEARBOX_RAT", "path": "Transmission", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Gearbox ratio"}
   ]}
 ]
 }
